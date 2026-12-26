@@ -82,3 +82,7 @@ Errors are logged to `%APPDATA%\WindowsDock\error.log`.
 - Shortcuts with no file target (some Store and shell shortcuts) can show a blank icon, and apps that only ship small icons look small.
 - The dock stays above fullscreen apps. Hiding it when a fullscreen app is in front is a planned improvement.
 - The background is a translucent tint, not a true blur (WPF layered windows can't use acrylic).
+
+## License
+
+[MIT](LICENSE)
